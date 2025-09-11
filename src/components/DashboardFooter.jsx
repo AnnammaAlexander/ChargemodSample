@@ -13,7 +13,7 @@ export const DashboardFooter = () => {
         <div>
           <div className="font-semibold text-white">Get in Touch</div>
           <p className="mt-2 text-sm">hello@chargemod.com</p>
-          <p className="text-sm">+91 0806 9161 180</p>
+          <p className="text-sm">+91 0806 9161 190</p>
         </div>
         <div>
           <div className="font-semibold text-white">Quick Links</div>
@@ -42,7 +42,7 @@ export const DashboardFooter = () => {
                 <a href="#">Terms & Conditions</a>
               </li>
               <li>
-                <a href="#">Privacy Policy</a>
+                <a href="#">Privacy</a>
               </li>
           </ul>
         </div>
